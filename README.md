@@ -36,10 +36,9 @@ Tested a deliberately weak server (v1), then hardened it (v2).
 | Repeated disconnects | File descriptor leak | No leak |
 | Idle client | Blocks others | Times out after 5s |
 
-**Limitations:** handles one client at a time, with no encryption or authentication.
-
-### Run it
-```bash
+Limitations:handles one client at a time, with no encryption or authentication.
+ Run it
+bash
 cd week2/q3 && make
 cd ../q4 && make
-```
+

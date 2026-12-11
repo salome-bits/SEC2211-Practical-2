@@ -1,8 +1,8 @@
 Student: Lukonde Salome Musenge  
 Course: Operating System Concepts & System Programming (SEC 2211)  
 Institution: Zambia University of Technology
-This repository contains low-level C system programming implementation, file descriptor manipulations, and POSIX system call security experiments for Week 1 (Questions 1 & 2)
-```text
+This repository contains low-level C system programming implementation, file descriptor manipulations, and POSIX system call security experiments for Week 1 (Questions 1 & 2) and week 2 (IPC Logging & TCP Server Security (Q3 & Q4))
+
 SEC2211-Practical-2/
 ├── README.md               <- Project documentation & setup instructions
 ├── docs/                   <- Technical report and submission presentation
